@@ -11,4 +11,6 @@ public interface AlunoEntityMapper {
     AlunoEntity toEntity(Aluno dto);
 
     AlunoResponse toResponse(AlunoEntity entity);
+
+    Aluno toDomain(AlunoEntity a);
 }
